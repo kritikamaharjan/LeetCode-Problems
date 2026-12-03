@@ -1,0 +1,1 @@
+select unique_id , name from EmployeeUNI eu right join employees e on e.id = eu.id
