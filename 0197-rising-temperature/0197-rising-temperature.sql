@@ -1,0 +1,1 @@
+select w1.id as Id from Weather w1 join Weather w2 on datediff(day, w2.recordDate, w1.recordDate) = 1 where w1.temperature > w2.temperature
